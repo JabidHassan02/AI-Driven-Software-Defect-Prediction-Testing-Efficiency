@@ -1,0 +1,22 @@
+name: defect-prediction-thesis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn=1.4.*
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - imbalanced-learn
+  - lightgbm
+  - xgboost
+  - optuna
+  - tqdm
+  - joblib
+  - pip
+  - pip:
+      - shap
+      - torch      # CPU-only wheel on pip will work; if GPU needs manual install

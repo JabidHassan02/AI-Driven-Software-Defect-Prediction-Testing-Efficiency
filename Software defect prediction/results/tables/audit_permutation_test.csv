@@ -1,0 +1,5 @@
+metric,value
+real_f1,0.6312
+shuffled_mean_f1,0.1181
+shuffled_std_f1,0.017
+delta,0.513

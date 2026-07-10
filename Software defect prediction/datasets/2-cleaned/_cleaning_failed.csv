@@ -1,0 +1,2 @@
+dataset,error,source_file
+kc2,"No label column found in ['loc', 'v(g)', 'ev(g)', 'iv(g)', 'n', 'v', 'l', 'd', 'i', 'e', 'b', 't', 'lOCode', 'lOComment', 'lOBlank', 'lOCodeAndComment', 'uniq_Op', 'uniq_Opnd', 'total_Op', 'total_Opnd', 'branchCount', 'problems']",D:\all reseach\B_Reseach\thesis\datasets\1-raw\01 - Reliable\kc2.csv
